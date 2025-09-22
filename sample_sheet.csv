@@ -1,0 +1,2 @@
+sample,fastq_1,fastq_2,strandedness
+sample01,/bioinformatics_resources/ngs_test_datasets/human/rnaseq/reads_1.fq.gz,/bioinformatics_resources/ngs_test_datasets/human/rnaseq/reads_2.fq.gz,forward
