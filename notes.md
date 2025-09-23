@@ -31,13 +31,16 @@ nextflow -c ./hyperqueue.nextflow.config \
     run Meshinchi-Lab/rnafusion_nf \
     -r dev \
     -profile hyperqueue \
-    --tools all \
+    --tools arriba,ctatsplicing,starfusion,stringtie,fastp,salmon \
     --input ./sample_sheet.csv \
     --genomes_base /bioinformatics_resources/genome_references/human/GRCh38/rnafusion_third_build \
     --outdir /mnt/bioinformatics/nextflow_out/2025-09-22_rnafusion_demo \
     --no_cosmic
 ```
 
+
 Summary:
+
     * added docker run options for uid and guid
+    
     * defined workDir outside home directory
