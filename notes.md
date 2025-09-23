@@ -25,7 +25,7 @@ nextflow -c /home/alessiogalimi/hyperqueue.nextflow.config \
 ```
 python3 -m venv venv
 python3 -m pip install -r requirements.txt 
-wget  /bioinformatics_resources/hyperqueue.nextflow.config .
+wget  https://raw.githubusercontent.com/Meshinchi-Lab/rnafusion_nf/refs/heads/hq_demo/hyperqueue.nextflow.config .
 
 nextflow -c ./hyperqueue.nextflow.config \
     run Meshinchi-Lab/rnafusion_nf \
